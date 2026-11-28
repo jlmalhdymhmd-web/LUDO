@@ -1,13 +1,7 @@
-name: Build Ludo Android APK
+name: Build Ludo Web and APK
 
 on:
   push:
-    branches:
-      - main
-      - master
-    tags:
-      - 'v*'
-  pull_request:
     branches:
       - main
       - master
@@ -31,6 +25,12 @@ jobs:
 
       - name: Build web bundle
         run: npm run build
+
+      - name: Upload Web ZIP for CrazyGames
+        uses: actions/upload-artifact@v4
+        with:
+          name: ludo-web-crazygames
+          path: dist/
 
       - name: Sync Capacitor Android
         run: npx cap sync android
