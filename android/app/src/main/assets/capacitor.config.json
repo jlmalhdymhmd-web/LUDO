@@ -1,0 +1,12 @@
+{
+	"appId": "com.jamalalamalhuda.ludo",
+	"appName": "LUDO",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": true,
+		"backgroundColor": "#09090b"
+	}
+}

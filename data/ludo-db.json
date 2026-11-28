@@ -1,0 +1,318 @@
+{
+  "users": {
+    "bot_tariq": {
+      "id": "bot_tariq",
+      "username": "طارق_الملك",
+      "isGuest": false,
+      "passwordHash": null,
+      "avatarId": "royal_falcon",
+      "frameId": "gold_filigree",
+      "titleId": "royal_grandmaster",
+      "coins": 2400,
+      "gems": 55,
+      "xp": 6400,
+      "level": 9,
+      "wins": 42,
+      "losses": 11,
+      "captures": 126,
+      "sixesRolled": 252,
+      "dailyStreak": 4,
+      "lastDailyClaim": null,
+      "lastWheelSpin": null,
+      "ownedItems": [
+        "ivory_classic",
+        "royal_pawn",
+        "walnut_gold",
+        "gold_filigree"
+      ],
+      "equipped": {
+        "dice": "ivory_classic",
+        "token": "royal_pawn",
+        "board": "walnut_gold",
+        "frame": "gold_filigree",
+        "title": "royal_grandmaster"
+      },
+      "friends": [],
+      "friendRequestsIn": [],
+      "friendRequestsOut": [],
+      "blocked": [],
+      "privacy": {
+        "allowFriendRequests": true,
+        "showOnline": true,
+        "allowStrangersInvite": true
+      },
+      "achievements": [
+        "first_win",
+        "capturer",
+        "six_master"
+      ],
+      "dailyQuests": {
+        "date": "2026-11-28",
+        "matchesPlayed": 2,
+        "wins": 1,
+        "captures": 3,
+        "sixes": 4,
+        "claimedIds": []
+      },
+      "tournaments": {
+        "dailyPoints": 340,
+        "weeklyPoints": 1850,
+        "joinedDaily": true,
+        "joinedWeekly": true
+      },
+      "lastSeen": "2026-11-28T13:12:01.348Z",
+      "createdAt": "2026-11-28T13:12:01.348Z"
+    },
+    "bot_layla": {
+      "id": "bot_layla",
+      "username": "Layla_Strategist",
+      "isGuest": false,
+      "passwordHash": null,
+      "avatarId": "emerald_queen",
+      "frameId": "emerald_crest",
+      "titleId": "falcon_ace",
+      "coins": 2400,
+      "gems": 55,
+      "xp": 4900,
+      "level": 8,
+      "wins": 31,
+      "losses": 9,
+      "captures": 93,
+      "sixesRolled": 186,
+      "dailyStreak": 4,
+      "lastDailyClaim": null,
+      "lastWheelSpin": null,
+      "ownedItems": [
+        "ivory_classic",
+        "royal_pawn",
+        "walnut_gold",
+        "emerald_crest"
+      ],
+      "equipped": {
+        "dice": "ivory_classic",
+        "token": "royal_pawn",
+        "board": "walnut_gold",
+        "frame": "emerald_crest",
+        "title": "falcon_ace"
+      },
+      "friends": [],
+      "friendRequestsIn": [],
+      "friendRequestsOut": [],
+      "blocked": [],
+      "privacy": {
+        "allowFriendRequests": true,
+        "showOnline": true,
+        "allowStrangersInvite": true
+      },
+      "achievements": [
+        "first_win",
+        "capturer",
+        "six_master"
+      ],
+      "dailyQuests": {
+        "date": "2026-11-28",
+        "matchesPlayed": 2,
+        "wins": 1,
+        "captures": 3,
+        "sixes": 4,
+        "claimedIds": []
+      },
+      "tournaments": {
+        "dailyPoints": 280,
+        "weeklyPoints": 1540,
+        "joinedDaily": true,
+        "joinedWeekly": true
+      },
+      "lastSeen": "2026-11-28T13:12:01.348Z",
+      "createdAt": "2026-11-28T13:12:01.348Z"
+    },
+    "bot_zaid": {
+      "id": "bot_zaid",
+      "username": "Zaid_Falcon",
+      "isGuest": false,
+      "passwordHash": null,
+      "avatarId": "cyber_knight",
+      "frameId": "diamond_halo",
+      "titleId": "falcon_ace",
+      "coins": 2400,
+      "gems": 55,
+      "xp": 3600,
+      "level": 7,
+      "wins": 24,
+      "losses": 14,
+      "captures": 72,
+      "sixesRolled": 144,
+      "dailyStreak": 4,
+      "lastDailyClaim": null,
+      "lastWheelSpin": null,
+      "ownedItems": [
+        "ivory_classic",
+        "royal_pawn",
+        "walnut_gold",
+        "diamond_halo"
+      ],
+      "equipped": {
+        "dice": "ivory_classic",
+        "token": "royal_pawn",
+        "board": "walnut_gold",
+        "frame": "diamond_halo",
+        "title": "falcon_ace"
+      },
+      "friends": [],
+      "friendRequestsIn": [],
+      "friendRequestsOut": [],
+      "blocked": [],
+      "privacy": {
+        "allowFriendRequests": true,
+        "showOnline": true,
+        "allowStrangersInvite": true
+      },
+      "achievements": [
+        "first_win",
+        "capturer",
+        "six_master"
+      ],
+      "dailyQuests": {
+        "date": "2026-11-28",
+        "matchesPlayed": 2,
+        "wins": 1,
+        "captures": 3,
+        "sixes": 4,
+        "claimedIds": []
+      },
+      "tournaments": {
+        "dailyPoints": 210,
+        "weeklyPoints": 1120,
+        "joinedDaily": true,
+        "joinedWeekly": true
+      },
+      "lastSeen": "2026-11-28T13:12:01.348Z",
+      "createdAt": "2026-11-28T13:12:01.348Z"
+    },
+    "bot_noura": {
+      "id": "bot_noura",
+      "username": "نورة_البطلة",
+      "isGuest": false,
+      "passwordHash": null,
+      "avatarId": "desert_phoenix",
+      "frameId": "bronze_ring",
+      "titleId": "tactician",
+      "coins": 2400,
+      "gems": 55,
+      "xp": 2500,
+      "level": 6,
+      "wins": 18,
+      "losses": 10,
+      "captures": 54,
+      "sixesRolled": 108,
+      "dailyStreak": 4,
+      "lastDailyClaim": null,
+      "lastWheelSpin": null,
+      "ownedItems": [
+        "ivory_classic",
+        "royal_pawn",
+        "walnut_gold",
+        "bronze_ring"
+      ],
+      "equipped": {
+        "dice": "ivory_classic",
+        "token": "royal_pawn",
+        "board": "walnut_gold",
+        "frame": "bronze_ring",
+        "title": "tactician"
+      },
+      "friends": [],
+      "friendRequestsIn": [],
+      "friendRequestsOut": [],
+      "blocked": [],
+      "privacy": {
+        "allowFriendRequests": true,
+        "showOnline": true,
+        "allowStrangersInvite": true
+      },
+      "achievements": [
+        "first_win",
+        "capturer",
+        "six_master"
+      ],
+      "dailyQuests": {
+        "date": "2026-11-28",
+        "matchesPlayed": 2,
+        "wins": 1,
+        "captures": 3,
+        "sixes": 4,
+        "claimedIds": []
+      },
+      "tournaments": {
+        "dailyPoints": 175,
+        "weeklyPoints": 890,
+        "joinedDaily": true,
+        "joinedWeekly": true
+      },
+      "lastSeen": "2026-11-28T13:12:01.348Z",
+      "createdAt": "2026-11-28T13:12:01.348Z"
+    },
+    "u_02bacb7cfcd732a7": {
+      "id": "u_02bacb7cfcd732a7",
+      "username": "Player_3343",
+      "isGuest": true,
+      "passwordHash": null,
+      "avatarId": "royal_falcon",
+      "frameId": "none",
+      "titleId": "challenger",
+      "coins": 1200,
+      "gems": 25,
+      "xp": 100,
+      "level": 2,
+      "wins": 0,
+      "losses": 0,
+      "captures": 0,
+      "sixesRolled": 0,
+      "dailyStreak": 0,
+      "lastDailyClaim": null,
+      "lastWheelSpin": null,
+      "ownedItems": [
+        "ivory_classic",
+        "royal_pawn",
+        "walnut_gold",
+        "none",
+        "royal_falcon",
+        "emerald_queen"
+      ],
+      "equipped": {
+        "dice": "ivory_classic",
+        "token": "royal_pawn",
+        "board": "walnut_gold",
+        "frame": "none",
+        "title": "challenger"
+      },
+      "friends": [],
+      "friendRequestsIn": [],
+      "friendRequestsOut": [],
+      "blocked": [],
+      "privacy": {
+        "allowFriendRequests": true,
+        "showOnline": true,
+        "allowStrangersInvite": true
+      },
+      "achievements": [],
+      "dailyQuests": {
+        "date": "2026-11-28",
+        "matchesPlayed": 0,
+        "wins": 0,
+        "captures": 0,
+        "sixes": 0,
+        "claimedIds": []
+      },
+      "tournaments": {
+        "dailyPoints": 0,
+        "weeklyPoints": 0,
+        "joinedDaily": false,
+        "joinedWeekly": false
+      },
+      "lastSeen": "2026-11-28T13:12:03.792Z",
+      "createdAt": "2026-11-28T13:12:03.792Z"
+    }
+  },
+  "directMessages": []
+}

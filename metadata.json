@@ -1,0 +1,6 @@
+{
+  "name": "LUDO Royale 3D — ليدو رويال",
+  "description": "Modern 3D social LUDO board game supporting 2-8 players, online multiplayer, private rooms, friends chat, tournaments, shop, and procedural music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
